@@ -80,6 +80,16 @@ A maior parte do trabalho foi de tentativa e correção: renderizar quadros de t
 
 Contém o vídeo, as imagens e os scripts. Os arquivos `.blend`, texturas, modelos e quadros renderizados ficaram de fora por serem pesados (vários GB). Por isso os scripts servem como referência do processo e não rodam sozinhos: dependem desses materiais, do Blender 5.2, do add-on MPFB, do FFmpeg e do Python com NumPy e Pillow.
 
+### Arquivos do projeto
+
+As cenas `.blend`, as texturas, as animações e o áudio (cerca de 1,4 GB) são guardados à parte, fora do GitHub. Para abrir em outro computador:
+
+1. Instale o Blender 5.2.
+2. Copie a pasta do projeto inteira, sem mudar a estrutura (os caminhos são relativos).
+3. Abra `blend/Nevoa_filme.blend`.
+
+Para rodar os scripts também são necessários FFmpeg, Python com NumPy e Pillow e, para refazer o personagem, o add-on MPFB.
+
 ## Créditos dos materiais livres
 
 - [Poly Haven](https://polyhaven.com) (CC0): árvores vivas, samambaias, pedras, troncos, lampião, barris, cadeira e texturas.
