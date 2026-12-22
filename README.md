@@ -2,9 +2,9 @@
 
 Curta de animação 3D de survival horror, com 49 segundos, feito no **Blender 5.2** por um agente de IA (**Claude Code**) a partir de um pedido em linguagem natural.
 
-![Prévia](imagens/previa.gif)
+[![Prévia](imagens/previa.gif)](https://otaviomr.github.io/nevoa-curta-blender/)
 
-**▶ [Assistir o vídeo](video/Nevoa.mp4)** (1080p, com som, 18 MB) · **[Versão original](https://github.com/OtavioMR/nevoa-curta-blender/releases/download/v1.0/Nevoa.mp4)** (161 MB)
+**▶ [Assistir o vídeo](https://otaviomr.github.io/nevoa-curta-blender/)** (no navegador, 1080p, com som) · **[Versão original](https://github.com/OtavioMR/nevoa-curta-blender/releases/download/v1.0/Nevoa.mp4)** (161 MB)
 
 Um guarda-florestal foge por uma trilha na floresta, à noite, com um lampião. Uma luz vermelha acende na névoa atrás dele. Ele chega a uma cabana iluminada, mas já tem alguém lá dentro.
 
